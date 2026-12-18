@@ -43,7 +43,7 @@ with `main`'s services as Podman Quadlet files.
 3. The Forgejo Runner will get new jobs, build the new images (from upstream) and push to the
 Raspberry Pi's Forgejo package registry.
 4. Now `main` can update to a newer version with all the image-based goodies; atomic updates,
-reproducability, stability, and roll-backs.
+reproducibility, stability, and roll-backs.
 5. As for the services, they will attach with podman. Quadlets work natively and can attach as
 `systemd` units.
 

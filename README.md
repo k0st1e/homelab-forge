@@ -13,6 +13,7 @@ integration and continuous delivery for Docker images.
 
 > [!TIP]
 > See the [`00-rpi-v1/`](./00-rpi-v1/) directory for related files.
+>
 > [Docs Page](./docs/00-guide.md).
 
 ### 01 The Revision
@@ -25,6 +26,7 @@ syncthing for backing-up files from my laptop.
 
 > [!TIP]
 > See the [`01-rpi-v2/`](./00-rpi-v2/) directory for related files.
+>
 > [Docs Page](./docs/01-guide.md).
 
 ### 02 The Overhaul
@@ -46,7 +48,8 @@ reproducability, stability, and roll-backs.
 `systemd` units.
 
 > [!TIP]
-> See the [`02-image-based/`](./02-image-based/) directory for related files. 
+> See the [`02-image-based/`](./02-image-based/) directory for related files.
+> 
 > [Docs Page](./docs/02-guide.md) currently contains sketches and general ideas.
 
 

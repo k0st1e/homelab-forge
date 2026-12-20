@@ -50,6 +50,6 @@
 - An example of connecting to a server.
 
 <figure>
-  <img src="./screenshots/04-feishin-server-details.png" width="1000">
+  <img src="./screenshots/04-feishin-server-details.png" width="500">
   <figcaption>Figure 5. Adding a server.</figcaption>
 </figure>

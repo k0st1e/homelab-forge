@@ -38,6 +38,7 @@ reproducibility, stability, and roll-backs.
 </figure>
 
 <br>
+
 > [!TIP]
 > Visit the docs page for additional information on how the image-based approach and Quadlets work.
 >
@@ -55,6 +56,7 @@ and [Forgejo](https://forgejo.org/)/[Forgejo Runner](https://forgejo.org/docs/v1
 for my local forge and CI/CD.
 
 <br>
+
 > [!TIP]
 > Visit the docs page for additional information on how the services are configured.
 >

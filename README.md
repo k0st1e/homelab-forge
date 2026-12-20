@@ -37,6 +37,7 @@ reproducibility, stability, and roll-backs.
   <figcaption>Figure 3. Pipeline flow.</figcaption>
 </figure>
 
+<br>
 > [!TIP]
 > Visit the docs page for additional information on how the image-based approach and Quadlets work.
 >
@@ -53,6 +54,7 @@ Currently self-hosted services include [Navidrome](https://www.navidrome.org/) f
 and [Forgejo](https://forgejo.org/)/[Forgejo Runner](https://forgejo.org/docs/v17.0/admin/actions/)
 for my local forge and CI/CD.
 
+<br>
 > [!TIP]
 > Visit the docs page for additional information on how the services are configured.
 >

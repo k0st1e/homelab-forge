@@ -1,7 +1,7 @@
 ## Homelab Forge
 
-The forge contains **guides** in the [docs](./docs/HOME.md), and **files** for each
-past but also current setup in my homelab.
+The forge contains guides in the [docs](./docs/HOME.md), and files for each
+past but also current setup of my homelab.
 
 ## Timeline
 
@@ -39,33 +39,22 @@ reproducibility, stability, and roll-backs.
 </figure>
 
 > [!TIP]
-> See the [`02-image-based/`](./02-image-based/) WIP.
-> 
-> [Docs Page](./docs/02-guide.md) WIP.
+> Visit the docs page for additional information on how the image-based approach and Quadlets work.
+>
+> [Docs Page](./02-image-based/02-outline.md) WIP - Empty.
 
 ---
 
-### 01 The Revision
+### 01 Raspberry Pi Setup
 Gitea, and Woodpecker were replaced by **Forgejo** and
 **Forgejo Runner** respectively. This was decided as Gitea
 is a for-profit company and using FOSS is important.
 
-Additionally, two (2) new services were introduced. Navidrome for music, and
-syncthing for backing-up files.
+Currently self-hosted services include [Navidrome](https://www.navidrome.org/) for music, [Syncthing](https://syncthing.net/) for back-up purposes, 
+and [Forgejo](https://forgejo.org/)/[Forgejo Runner](https://forgejo.org/docs/v17.0/admin/actions/)
+for my local forge and CI/CD.
 
 > [!TIP]
-> See the [`01-rpi-v2/`](./00-rpi-v2/) directory for related files.
+> Visit the docs page for additional information on how the services are configured.
 >
-> [Docs Page](./docs/01-guide.md).
-
----
-
-### 00 The Beginning
-A self-hosted setup of **Gitea**, and **Woodpecker**. Gitea acted
-as my local forge, and Woodpecker integrated for continuous
-integration and continuous delivery for Docker images.
-
-> [!TIP]
-> See the [`00-rpi-v1/`](./00-rpi-v1/) directory for related files.
->
-> [Docs Page](./docs/00-guide.md).
+> [Docs Page](./01-rpi-v2/01-outline.md).

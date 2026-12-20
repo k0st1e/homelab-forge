@@ -1,7 +1,6 @@
 ## Homelab Forge
 
-The forge contains guides in the [docs](./docs/HOME.md), and files for each
-past but also current setup of my homelab.
+The forge contains guides and files for each past but also current setup of my homelab.
 
 ## Timeline
 

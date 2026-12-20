@@ -7,7 +7,7 @@
 ## Dashboards
 
 <figure>
-  <img src="./sreenshots/01-syncthing-dashboards.png" width="500">
+  <img src="./screenshots/01-syncthing-dashboards.png" width="500">
   <figcaption>Figure 1. Left: Laptop - Right: Raspberry Pi</figcaption>
 </figure>
 
@@ -33,20 +33,20 @@ Laptop folder is tracked
 ## Folder Paths
 
 <figure>
-  <img src="./sreenshots/02-folder-paths.png" width="500">
+  <img src="./screenshots/02-folder-paths.png" width="500">
   <figcaption>Figure 2. Left: Laptop – Right: Pi. Note the folder paths.</figcaption>
 </figure>
 
 ## Trash Can File Versioning
 
 <figure>
-  <img src="./sreenshots/03-trash-can-versioning.png" width="500">
+  <img src="./screenshots/03-trash-can-versioning.png" width="500">
   <figcaption>Figure 3. Left: Laptop – Right: Pi. Note the “Trash Can File Versioning” on the Pi side.</figcaption>
 </figure>
 
 ## Ignore Patterns
 
 <figure>
-  <img src="./sreenshots/04-ignore-patterns.png" width="500">
+  <img src="./screenshots/04-ignore-patterns.png" width="500">
   <figcaption>Figure 4. Left: Laptop – Right: Pi. Note the “ignore patterns” at the Laptop side.</figcaption>
 </figure>

@@ -21,7 +21,7 @@ with services defined as Podman Quadlets.
   <figcaption>Figure 1. Image-based approach.</figcaption>
 </figure>
 
-- Services wise, Quadlets work natively and can attach as `systemd` units.
+- Services wise, they are defined as Podman Quadlet files and run as systemd units.
 - The base-image will be described in a Containerfile and the Quadlets will be copied.
 
 <figure>

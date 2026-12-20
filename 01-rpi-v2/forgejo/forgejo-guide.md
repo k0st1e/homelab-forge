@@ -42,7 +42,7 @@
     ```
     
 - A directory named `forgejo-runner-pi/` lives at `~` with sub-directories of `data/.cache/`.
-- Below the []`docker-compose.yml`](./runner/docker-compose.yml) is written with comments for more information.
+- Below the [`docker-compose.yml`](./runner/docker-compose.yml) is written with comments for more information.
 
     ```yaml
     services:
@@ -121,14 +121,14 @@ There are various ways to register a runner.
 - Using the UUID, and the token, we register the runner in `runner-config.yml`. See below for before and after.
 
 <figure>
-  <img src="./screenshots/02-default-runner-config.png" width="1000">
+  <img src="./screenshots/02-default-runner-config.png" width="750">
   <figcaption>Figure 2. Default runner-config.yml file.</figcaption>
 </figure>
 
 <br>
 
 <figure>
-  <img src="./screenshots/03-runner-config-with-registration.png" width="1000">
+  <img src="./screenshots/03-runner-config-with-registration.png" width="750">
   <figcaption>Figure 3. Edited runner-config.yml file – Registration complete.</figcaption>
 </figure>
 
@@ -140,7 +140,7 @@ There are various ways to register a runner.
 - After defining labels we can now use them with `runs-on`.
 
 <figure>
-  <img src="./screenshots/04-adding-runner-labels.png" width="1000">
+  <img src="./screenshots/04-adding-runner-labels.png" width="750">
   <figcaption>Figure 4. Three labels – java-temurin-17, docker-cli, and node-lts.</figcaption>
 </figure>
 
@@ -148,21 +148,21 @@ There are various ways to register a runner.
 - The solution is to append `host` to the `network`. This means the job's host (a job running) its parent, is the DinD.
 
 <figure>
-  <img src="./screenshots/05-jobs-need-dind-host.png" width="1000">
+  <img src="./screenshots/05-jobs-need-dind-host.png" width="750">
   <figcaption>Figure 5. network: host refers to the job's host, its parent.</figcaption>
 </figure>
 
 - Also each job container needs the DOCKER_HOST environment. Docker commands will know to call DinD.
 
 <figure>
-  <img src="./screenshots/06-jobs-need-the-address-of-dind.png" width="1000">
+  <img src="./screenshots/06-jobs-need-the-address-of-dind.png" width="750">
   <figcaption>Figure 6. DOCKER_HOST the address so job containers get to call DinD.</figcaption>
 </figure>
 
 - Installation, registration, and configuration of the runner is now complete. Three (3) labels and the job containers work with DinD. The runner is now idle.
 
 <figure>
-  <img src="./screenshots/07-runner-registered-in-forgejo.png" width="1000">
+  <img src="./screenshots/07-runner-registered-in-forgejo.png" width="750">
   <figcaption>Figure 7. Idle runner with three labels.</figcaption>
 </figure>
 

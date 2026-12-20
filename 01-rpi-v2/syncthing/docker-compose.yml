@@ -1,0 +1,16 @@
+services:
+  syncthing:
+    image: syncthing/syncthing:latest
+    container_name: syncthing
+    environment:
+      - PUID=1000
+      - PGID=1000
+    volumes:
+      - type: bind
+        source: /mnt/ssd/.syncthing
+        target: /var/syncthing
+      - type: bind
+        source: /mnt/ssd/p2pCloud
+        target: /p2pCloud
+    network_mode: host
+    restart: unless-stopped

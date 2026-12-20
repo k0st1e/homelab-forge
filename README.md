@@ -2,6 +2,15 @@
 
 The forge contains guides and files for each past but also current setup of my homelab.
 
+> [!NOTE]
+> Current self-hosted services and their guides.
+>
+> | Setup Guide | File (`.yaml`) |
+> |-------|------|
+> | [Syncthing Guide](./01-rpi-v2/syncthing/syncthing-guide.md) | [docker-compose.yml](./01-rpi-v2/syncthing/docker-compose.yml) |
+> | [Navidrome Guide](./01-rpi-v2/navidrome/navidrome-guide.md) | [docker-compose.yml](./01-rpi-v2/navidrome/docker-compose.yml) |
+> | [Forgejo Guide](./01-rpi-v2/forgejo/forgejo-guide.md) | [Forge yml](./01-rpi-v2/forgejo/forge/docker-compose.yml) - [Runner yml](./01-rpi-v2/forgejo/runner/docker-compose.yml) |
+
 ## Timeline
 
 ### 02 The Overhaul
@@ -39,7 +48,7 @@ reproducibility, stability, and roll-backs.
 
 <br>
 
-> [!TIP]
+> [!NOTE]
 > Visit the docs page for additional information on how the image-based approach and Quadlets work.
 >
 > [Docs Page](./02-image-based/02-outline.md) WIP - Empty.
@@ -57,7 +66,7 @@ for my local forge and CI/CD.
 
 <br>
 
-> [!TIP]
+> [!NOTE]
 > Visit the docs page for additional information on how the services are configured.
 >
 > [Docs Page](./01-rpi-v2/01-outline.md).

@@ -1,6 +1,5 @@
 services:
   docker-in-docker:
-    # Newer dind fails to pull images if needed for the runner :(
     image: docker:28-dind
     container_name: 'docker_dind'
     privileged: 'true'

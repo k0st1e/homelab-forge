@@ -25,28 +25,29 @@ such as Navidrome, Syncthing, Immich and Forgejo Runner for CI/CD.
 containing Forgejo along with repositories that describe the operating system of the mini server along
 with services defined as Podman Quadlets.
 
-<figure>
+<p>
   <img src="./02-image-based/research/image-based-approach.png" width="500">
-  <figcaption>Figure 1. Image-based approach.</figcaption>
-</figure>
+  <br>
+  <em>Figure 1. Image-based approach.</em>
+</p>
 
 - Services wise, they are defined as Podman Quadlet files and run as systemd units.
-- The base-image will be described in a Containerfile and the Quadlets will be copied.
+- The base-image will be described in a `Containerfile` and the Quadlets will be copied.
 
-<figure>
+<p>
   <img src="./02-image-based/research/container-file-quadlets.png" width="500">
-  <figcaption>Figure 2. Containerfile and Quadlets.</figcaption>
-</figure>
+  <br>
+  <em>Figure 2. Containerfile and Quadlets.</em>
+</p>
 
 - The mini server can update to a newer version with all the image-based goodies; atomic updates,
 reproducibility, stability, and roll-backs.
 
-<figure>
+<p>
   <img src="./02-image-based/research/pipeline-flow.png" width="500">
-  <figcaption>Figure 3. Pipeline flow.</figcaption>
-</figure>
-
-<br>
+  <br>
+  <em>Figure 3. Pipeline flow.</em>
+</p>
 
 > [!NOTE]
 > Visit the docs page for additional information on how the image-based approach and Quadlets work.

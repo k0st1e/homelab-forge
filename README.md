@@ -5,7 +5,7 @@ The forge contains guides and files for each past but also current setup of my h
 > [!NOTE]
 > Current self-hosted services and their guides.
 >
-> | Setup Guide | File (`.yaml`) |
+> | Setup Guide | File (`.yml`) |
 > |-------|------|
 > | [Syncthing Guide](./01-rpi-v2/syncthing/syncthing-guide.md) | [docker-compose.yml](./01-rpi-v2/syncthing/docker-compose.yml) |
 > | [Navidrome Guide](./01-rpi-v2/navidrome/navidrome-guide.md) | [docker-compose.yml](./01-rpi-v2/navidrome/docker-compose.yml) |
@@ -50,7 +50,7 @@ reproducibility, stability, and roll-backs.
 </p>
 
 > [!NOTE]
-> Visit the docs page for additional information on how the image-based approach and Quadlets work.
+> Visit the docs page for additional information on how the image-based approach (bootc) and Quadlets work.
 >
 > [Docs Page](./02-image-based/02-outline.md) WIP - Empty.
 
@@ -58,16 +58,16 @@ reproducibility, stability, and roll-backs.
 
 ### 01 Raspberry Pi Setup
 Gitea, and Woodpecker were replaced by **Forgejo** and
-**Forgejo Runner** respectively. This was decided as Gitea
+**Forgejo Runner** respectively. This was done as Gitea
 is a for-profit company and using FOSS is important.
 
-Currently self-hosted services include [Navidrome](https://www.navidrome.org/) for music, [Syncthing](https://syncthing.net/) for back-up purposes, 
+Current self-hosted services include [Navidrome](https://www.navidrome.org/) for music, [Syncthing](https://syncthing.net/) for back-up purposes, 
 and [Forgejo](https://forgejo.org/)/[Forgejo Runner](https://forgejo.org/docs/v17.0/admin/actions/)
-for my local forge and CI/CD.
+for my local Forge and CI/CD.
 
 <br>
 
 > [!NOTE]
-> Visit the docs page for additional information on how the services are configured.
+> Visit the docs page below for additional information on how the services are configured.
 >
 > [Docs Page](./01-rpi-v2/01-outline.md).
